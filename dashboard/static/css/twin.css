@@ -1,0 +1,30 @@
+.twin {
+  display:grid; grid-template-columns:minmax(0,3fr) minmax(385px,2fr);
+  gap:22px; padding:18px; margin:16px 0; font-size:12px; color:var(--text-2);
+  --mint:#50dec1; --tone:var(--mint);
+}
+.twin-view {display:flex; flex-direction:column; gap:12px; min-width:0}
+.twin-bar {display:flex; align-items:center; gap:7px; flex-wrap:wrap}
+.twin-bar strong,.twin h2 {color:var(--mint); letter-spacing:1.2px; font-size:11px; margin:0; text-transform:uppercase}
+.twin-bar a,#twinPower {margin-left:auto; color:var(--brand-2)}
+#twinFrame {display:block; width:100%; height:460px; flex:1 0 460px; border:1px solid var(--line); border-radius:14px; background:var(--bg)}
+.twin button {color:var(--text); background:var(--panel-3); border:1px solid var(--line-strong); border-radius:9px; padding:8px 11px; cursor:pointer; font:inherit; font-weight:600}
+.twin button:hover,.twin button[aria-pressed=true] {color:var(--tone); border-color:var(--tone); background:color-mix(in srgb,var(--tone) 10%,var(--bg))}
+.twin button:disabled {opacity:.65; cursor:wait}
+.twin [data-level=major],.twin [data-level=minor] {--tone:#ffbb60}
+.twin [data-level=critical],#twinError {--tone:#ff7780; color:var(--tone)}
+#twinOptions {display:grid; grid-template-columns:1fr 1fr; gap:6px; margin:10px 0 12px}
+#twinOptions button {text-align:left}
+#twinOptions button:first-child {grid-column:1/-1}
+#twinOptions button:before {content:""; display:inline-block; width:7px; height:7px; margin-right:8px; background:var(--tone); border-radius:50%}
+.twin-flow {list-style:none; padding:0; margin:0; counter-reset:stage; line-height:1.55}
+.twin-flow li {position:relative; padding:7px 0 7px 30px; border-top:1px solid var(--line); overflow-wrap:anywhere}
+.twin-flow li:before {counter-increment:stage; content:counter(stage,decimal-leading-zero); position:absolute; left:0; color:var(--mint); font:600 11px/19px monospace}
+.twin-flow b {color:var(--text); margin-right:6px}
+#twinRGB {display:inline-block; width:10px; height:10px; border-radius:3px}
+#twinCut,#twinSeverity:not(:empty) {background:#ffbb6026; color:#ffbb60; padding:2px 5px; border-radius:5px; margin-right:6px}
+#twinScore {display:block; width:100%; height:5px; margin:6px 0; accent-color:var(--mint)}
+#twinBot {color:var(--brand-2)}
+#twinBubble {background:#163047; border-radius:3px 12px 12px 12px; margin-top:6px; padding:10px 12px; white-space:pre-line; max-height:108px; overflow:auto}
+@media(max-width:980px){.twin{grid-template-columns:minmax(0,1fr); padding:12px}}
+@media(max-width:480px){.twin button{padding:7px;font-size:11px}.twin-bar a{margin-left:0}}

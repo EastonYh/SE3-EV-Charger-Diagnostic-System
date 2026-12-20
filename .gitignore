@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env
+*.log
+*.blend1
+dashboard/data/telegram.json
+dashboard/data/uploads/*
+!dashboard/data/uploads/.gitkeep
+dashboard/tests/.work/
+dashboard/tests/.work*
+3d_scene/dist/
+.DS_Store
+Thumbs.db

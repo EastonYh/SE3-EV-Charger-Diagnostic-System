@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:03,850
+SE-3 Remote EV Charger Fault Diagnosis System: non-invasive edge sensing, 4G cloud ML diagnosis, and Telegram alerts.
+
+2
+00:00:04,000 --> 00:00:08,350
+At the physical Malaysian EV station, our diagnostic unit mounts discreetly behind the charger on an independent ground pole—zero drilling and minimal footprint.
+
+3
+00:00:08,500 --> 00:00:12,350
+Exploded CAD view of EVCase R4: ASA housing, silicone seal, lid with 16 M2 bolts, internal carrier, and PCB—positioned low and protected behind the charger.
+
+4
+00:00:12,500 --> 00:00:16,850
+Remote operators view a clean, decluttered Cloud Dashboard—no live car park camera needed. Both Sentral Plaza bays report healthy charging (2/2 Online, 0 Open Faults).
+
+5
+00:00:17,000 --> 00:00:21,350
+Scenario 1 (AC Wallbox): The screenless AC charger blinks red. Our optical RGB LED sensor detects the red pattern locally on ESP32 and uploads via 4G LTE.
+
+6
+00:00:21,500 --> 00:00:25,350
+The Cloud Dashboard immediately updates via SSE: Bay 02 turns Faulted (1/2 Online) and raises a clean, scannable alert routed to the Technician.
+
+7
+00:00:25,500 --> 00:00:30,350
+Clicking the alert opens the detail drawer with full ESP32 -> 4G -> Cloud ML diagnosis (95% confidence), RGB (245, 38, 38), 50 Hz ON, Car Sensor 0.85 m, and Telegram preview.
+
+8
+00:00:30,500 --> 00:00:34,350
+Scenario 2 (DC Pillar): When switched to a DC fast charger, a side-hugging micro-camera reads screen error code E-042 while remaining protected alongside the pillar.
+
+9
+00:00:34,500 --> 00:00:38,850
+Cloud ML fuses OCR code E-042 with 0 kW output to diagnose an Emergency Stop (94% confidence), immediately alerting Site Staff via Telegram.
+
+10
+00:00:39,000 --> 00:00:44,350
+Scenario 3 (Single Charger Trip): Bay 02 loses 50 Hz mains, but its diagnostic unit stays on mains and Bay 01 keeps charging (1/2 Online)—confirming a single-charger trip for an Electrician.
+
+11
+00:00:44,500 --> 00:00:49,850
+Scenario 4 (Station Blackout): When the entire station loses power, both bays go offline (0/2 Online) and both units switch to 5 V backup battery (84%/86%)—still reporting over 4G LTE.
+
+12
+00:00:50,000 --> 00:00:55,350
+Combining 50 Hz OFF, site mains loss, and 5 V backup battery switchover, Cloud ML confirms a Station-Wide Power Outage (99%) and escalates immediately to Site Facility / Utility (TNB).
+
+13
+00:00:55,500 --> 00:00:59,350
+SE-3 delivers fast, accurate, non-invasive remote fault diagnosis—separating charger faults from site blackouts with live Cloud ML and Telegram alerts.
